@@ -10,3 +10,11 @@ The system maintains information about:
 
 The system helps students and college staff
 manage event information easily.
+
+## Development Team
+
+Developed by: Hemanth Kumar
+
+Department: MCA
+
+Project: College Event Management System
