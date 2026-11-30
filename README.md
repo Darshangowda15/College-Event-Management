@@ -13,7 +13,7 @@ manage event information easily.
 
 ## Development Team
 
-Developed by: Hemanth Kumar
+Developed by: Darshan
 
 Department: MCA
 
