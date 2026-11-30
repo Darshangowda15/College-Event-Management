@@ -7,4 +7,10 @@ Description: Technical competitions and coding events.
 Description: Dance, singing and cultural activities.
 
 3. Sports Day
-Description: Sports competitions for students.
+Description: Sports competitions for students.\
+
+4. Workshop
+Description: Technical workshop for students.
+
+5. Project Exhibition
+Description: Students display their final year projects.
